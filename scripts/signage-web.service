@@ -1,0 +1,21 @@
+[Unit]
+Description=Pi Signage - Web Server
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=signage
+Group=signage
+WorkingDirectory=/home/signage/pi-signage
+EnvironmentFile=-/home/signage/pi-signage/.env
+ExecStart=/home/signage/pi-signage/venv/bin/python /home/signage/pi-signage/server.py
+Restart=always
+RestartSec=5
+StartLimitIntervalSec=120
+StartLimitBurst=10
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

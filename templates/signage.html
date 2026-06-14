@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>Signage</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/signage.css') }}">
+</head>
+<body
+  data-poll="{{ poll_sec }}"
+  data-transition="{{ transition_ms }}"
+  data-fit="{{ fit }}"
+  data-muted="{{ video_muted }}">
+
+  <div id="stage">
+    <div class="layer" data-slot="0"></div>
+    <div class="layer" data-slot="1"></div>
+  </div>
+
+  <div id="message">Loading signage&hellip;</div>
+
+  <script src="{{ url_for('static', filename='js/signage.js') }}"></script>
+</body>
+</html>

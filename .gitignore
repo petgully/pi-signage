@@ -1,0 +1,17 @@
+# Local content cache (synced from Google Drive - never committed)
+media/
+
+# Secrets: service-account JSON, tokens, env
+secrets/
+.env
+
+# Python
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db

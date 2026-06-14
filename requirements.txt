@@ -1,0 +1,4 @@
+# Pi Signage - Python dependencies
+# (rclone is a system package installed via apt by scripts/install.sh)
+Flask==3.0.3
+python-dotenv==1.0.1

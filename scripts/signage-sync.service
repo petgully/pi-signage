@@ -1,0 +1,14 @@
+[Unit]
+Description=Pi Signage - Content Sync (Google Drive)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=signage
+Group=signage
+WorkingDirectory=/home/signage/pi-signage
+EnvironmentFile=-/home/signage/pi-signage/.env
+ExecStart=/home/signage/pi-signage/venv/bin/python /home/signage/pi-signage/sync.py
+StandardOutput=journal
+StandardError=journal

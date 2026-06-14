@@ -1,0 +1,13 @@
+[Unit]
+Description=Pi Signage - periodic content sync from Google Drive
+
+[Timer]
+# First sync shortly after boot, then every interval. install.sh rewrites
+# OnUnitActiveSec from SIGNAGE_SYNC_INTERVAL_SEC.
+OnBootSec=30
+OnUnitActiveSec=300
+Persistent=true
+Unit=signage-sync.service
+
+[Install]
+WantedBy=timers.target
